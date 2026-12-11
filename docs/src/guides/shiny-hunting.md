@@ -9,7 +9,7 @@ order: 5
 
 - Every Pokémon you can obtain can be shiny, even traded Pokémon. There are no shiny locks.
 - The shiny odds are 1/256.
-- DexNav Pokémon have a higher chance of being shiny at streaks of 50 and 100.
+- When using Dexnav, the shiny odds rise after a streak of 50+, and even further past 100+ chain.
 
 ## Elm's lab starters
 

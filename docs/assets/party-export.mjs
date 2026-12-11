@@ -288,7 +288,7 @@ function statLine(stats, pick, include = () => true) {
 export function formatPartyExport(view) {
   const notes = [
     `Exported from Soulgold ${view.romVersion}${view.trainerName ? ` by ${view.trainerName}` : ""}: ${view.hallOfFame ? "Hall of Fame team, " : ""}${view.mode}, ${badgeLabel(view.badges)}, ${view.playTime} played.`,
-    "Soulgold has custom abilities and and changes to moves so direct transfer to Showdown won't work.",
+    "Soulgold has custom abilities and changes to moves so direct transfer to Showdown won't work.",
     "IVs reflect Hyper Training; Hidden Power uses the original IVs. Nature reflects any mint used.",
   ];
   const blocks = view.members.map(member => {

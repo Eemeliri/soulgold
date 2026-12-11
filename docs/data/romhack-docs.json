@@ -267600,10 +267600,10 @@
       "locations": [
         {
           "map": "Goldenrod City",
-          "source": "Gift"
+          "source": "Night time only gift"
         }
       ],
-      "location": "Goldenrod City (Gift)",
+      "location": "Goldenrod City (Night time only gift)",
       "slug": "tm23",
       "moveSlug": "smack-down"
     },
@@ -268247,11 +268247,11 @@
       "pp": 5,
       "locations": [
         {
-          "map": "Southern Passage",
+          "map": "Abandoned Lab",
           "source": "Item ball"
         }
       ],
-      "location": "Southern Passage (Item ball)",
+      "location": "Abandoned Lab (Item ball)",
       "slug": "tm50",
       "moveSlug": "overheat"
     },
@@ -274284,11 +274284,11 @@
       "itemIcons": [],
       "locations": [
         {
-          "map": "Southern Passage",
+          "map": "Abandoned Lab",
           "source": "Item ball"
         }
       ],
-      "location": "Southern Passage (Item ball)",
+      "location": "Abandoned Lab (Item ball)",
       "slug": "mirror-herb"
     },
     {
@@ -349689,7 +349689,7 @@
       "category": "Guide",
       "order": 5,
       "source": "guides/shiny-hunting.md",
-      "content": "## Basics\n\n- Every Pok\u00e9mon you can obtain can be shiny, even traded Pok\u00e9mon. There are no shiny locks.\n- The shiny odds are 1/256.\n- DexNav Pok\u00e9mon have a higher chance of being shiny at streaks of 50 and 100.\n\n## Elm's lab starters\n\n1. Save in front of the starter case before opening it.\n2. Open the case and check the starters. A shiny starter has a gold colored ball, and its sprite is shiny when hovered.\n3. If the starter you want is not shiny, soft reset the game and check again.\n\n## Eggs\n\n- Eggs use the base 1/256 odds. The Masuda Method is not enabled in this hack.\n- Having a shiny parent boosts the odds of offspring being shiny. Having both parents shiny boosts this even more.\n- Gift eggs can be shiny just like any regular gift Pok\u00e9mon.\n- Shiny eggs have blue dots on their sprite.\n- An egg's shininess when breeding at the Day Care is decided when the egg is spawned at the Daycare Man, not when it's accepted/hatches.\n- The Day-Care Man says, \"This Egg looks quite different from the ones we usually see!\" when a shiny egg is ready. This message is shown before he asks if you want the egg.\n- Accept the egg if you see this special message. Otherwise, decline it and walk until another egg is ready.\n\n## Legendaries, statis encounters and gifts\n\nSave directly before starting the encounter or receiving the Pok\u00e9mon. If it is not shiny, soft reset and try again.\nGift Pok\u00e9mon show as shiny in the preview screen when received.\n\nRaikou, Entei and Suicune are rolled when they are released in Burned Tower. Their shininess does not change each time they are encountered. It is recommended that you instead Shiny Genome them if you wish to have them as shiny.\n\n## NPC trades\n\nNPC trades can be shiny and have 12 times the normal shiny chance. Save before completing the trade, then soft reset if needed. The sprite will show as shiny during the trade animation.\n\n\n## Note about save states\n\nYou may use save states to shiny hunt many of these faster, but you have to occasionally advance the RNG by opening a bag or taking a few steps for example, so that you don't get stuck in the same outcomes."
+      "content": "## Basics\n\n- Every Pok\u00e9mon you can obtain can be shiny, even traded Pok\u00e9mon. There are no shiny locks.\n- The shiny odds are 1/256.\n- When using Dexnav, the shiny odds rise after a streak of 50+, and even further past 100+ chain.\n\n## Elm's lab starters\n\n1. Save in front of the starter case before opening it.\n2. Open the case and check the starters. A shiny starter has a gold colored ball, and its sprite is shiny when hovered.\n3. If the starter you want is not shiny, soft reset the game and check again.\n\n## Eggs\n\n- Eggs use the base 1/256 odds. The Masuda Method is not enabled in this hack.\n- Having a shiny parent boosts the odds of offspring being shiny. Having both parents shiny boosts this even more.\n- Gift eggs can be shiny just like any regular gift Pok\u00e9mon.\n- Shiny eggs have blue dots on their sprite.\n- An egg's shininess when breeding at the Day Care is decided when the egg is spawned at the Daycare Man, not when it's accepted/hatches.\n- The Day-Care Man says, \"This Egg looks quite different from the ones we usually see!\" when a shiny egg is ready. This message is shown before he asks if you want the egg.\n- Accept the egg if you see this special message. Otherwise, decline it and walk until another egg is ready.\n\n## Legendaries, statis encounters and gifts\n\nSave directly before starting the encounter or receiving the Pok\u00e9mon. If it is not shiny, soft reset and try again.\nGift Pok\u00e9mon show as shiny in the preview screen when received.\n\nRaikou, Entei and Suicune are rolled when they are released in Burned Tower. Their shininess does not change each time they are encountered. It is recommended that you instead Shiny Genome them if you wish to have them as shiny.\n\n## NPC trades\n\nNPC trades can be shiny and have 12 times the normal shiny chance. Save before completing the trade, then soft reset if needed. The sprite will show as shiny during the trade animation.\n\n\n## Note about save states\n\nYou may use save states to shiny hunt many of these faster, but you have to occasionally advance the RNG by opening a bag or taking a few steps for example, so that you don't get stuck in the same outcomes."
     },
     {
       "slug": "megaevolutions",
